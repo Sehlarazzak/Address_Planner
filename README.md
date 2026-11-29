@@ -109,9 +109,8 @@ The expected round-trip time is twice the per-direction delay, because every pin
 - Ping matrix below 100 % right after deploy: OSPF has not converged. Wait 30 seconds and rerun `pingmatrix`; `runlab` already retries once.
 - A long command split across two lines when pasted: paste each command on one line.
 
-## Team and AI use
+## Team
 
 Tania: VLSM sizing, IPv4 allocator and site-aligned allocation, IPv4 plan checks, fixed vs VLSM comparison, summarization analysis, metrics and CSV, Wireshark analysis.
 Sehla: IPv6 allocation, input and IPv6 plan validation, FRR and containerlab generation, lab tooling (ping matrix, evidence, run-lab, delay/loss runner), experiments, architecture document.
 
-AI assistance is described in [`AI_USE_DISCLOSURE.md`](AI_USE_DISCLOSURE.md).
