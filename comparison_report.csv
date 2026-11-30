@@ -1,0 +1,4 @@
+organization,subnets,block_size,fixed_allocated,fixed_needed,fixed_wasted,fixed_utilization_pct,flat_allocated,flat_needed,flat_wasted,flat_utilization_pct,aligned_allocated,aligned_needed,aligned_wasted,aligned_utilization_pct,routes_before,routes_after,allocation_time_ms_median
+"Small (3 LANs, 2 routers)",4,512,512,212,300,41.41,228,212,16,92.98,292,212,80,72.6,4,3,0.1549
+"Medium (6 LANs, 3 routers)",8,2048,2048,521,1527,25.44,680,521,159,76.62,904,521,383,57.63,8,4,0.2246
+"Large (10 LANs, 4 routers)",13,8192,6656,932,5724,14.0,1420,932,488,65.63,1680,932,748,55.48,13,5,0.3137
