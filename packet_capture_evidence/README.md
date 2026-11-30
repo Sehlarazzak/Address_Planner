@@ -1,0 +1,6 @@
+# Packet Capture Evidence (C1–C3)
+
+These annotated Wireshark screenshots capture ICMP and ICMPv6 echo traffic across impairment conditions C1 (0 ms, 0% loss), C2 (50 ms, 2% loss), and C3 (100 ms, 5% loss) using relative inter-packet timing (`Seconds Since Previous Displayed Packet`). Because `tc netem` delay is applied symmetrically on both egress interfaces of the router-to-router link, the observed echo reply delay equals twice the configured per-direction `netem` delay. 
+Specifically, the time gap between an `echo request` and its matching `echo reply` increases from roughly `0.0003 s` under C1 (0 ms each way) to about `0.10 s` under C2 (50 ms each way, `2 x 50 ms`) and about `0.20 s` under C3 (100 ms each way, `2 x 100 ms`). 
+Packet loss also rises from the baseline `0%` in C1 to `2%` per-direction loss in C2 and `5%` per-direction loss in C3, visible as delayed/out-of-order pairings and missing responses (`no response found`).
+ Each annotated PNG highlights the `echo request`, `echo reply`, and corresponding time gap so the round-trip latency and loss behavior across conditions are immediately clear.
